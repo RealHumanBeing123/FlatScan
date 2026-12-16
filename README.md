@@ -11,6 +11,10 @@ Phone scanner apps do this, but many are online-only, add watermarks or want a s
 5. **Makes the text searchable:** the PDF shows the clean picture, and the recognised text is hidden behind it, so you can search, select and copy words in any PDF reader.
 6. Several photos become one multi-page PDF, in the order of your list.
 
+<img width="1920" height="1048" alt="FS" src="https://github.com/user-attachments/assets/a86ba215-b83c-4486-bad4-3d8a6cdedf9b" />
+
+<img width="1372" height="1052" alt="FS2" src="https://github.com/user-attachments/assets/ea9fddea-4307-4247-8222-50c6152f9761" />
+
 ## Install (Windows)
 
 1. Download this folder (green **Code** button, then **Download ZIP**) and unzip it.
